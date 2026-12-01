@@ -17,11 +17,10 @@ favicon: 'assets/images/logo.png'
 google_analytics: 'G-6VFCZMQV40'
 disqus: 'uscache'
 comments: true
-# url: "https://uscache.github.io/blog"
-# baseurl: "/"
-
-# not specifying `url`: entries in sitemap becomes ~//ARTICLE
-# `url: https://uscache.github.io/blog`: ~/blog/blog
+url: "https://uscache.github.io"
+baseurl: ""   # 保持空字串；設成 "/" 會讓網址變成 ~//ARTICLE
+lang: "zh-TW"
+locale: "zh_TW"
 
 # Plugins
 plugins:
@@ -29,22 +28,12 @@ plugins:
   # - jekyll-sitemap
   - jekyll-feed
   - jekyll-seo-tag
-  - jekyll-archives
   - jekyll-remote-theme
 
 
 # Pagination
 paginate: 20
 paginate_path: "/page:num"
-
-
-# Archives
-jekyll-archives:
-  enabled:
-    - categories
-  layout: archive
-  permalinks:
-    category: '/category/:name/'
 
 
 # Misc.
