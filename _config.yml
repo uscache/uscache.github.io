@@ -22,6 +22,19 @@ baseurl: ""   # 保持空字串；設成 "/" 會讓網址變成 ~//ARTICLE
 lang: "zh-TW"
 locale: "zh_TW"
 
+# 結構化資料 (JSON-LD) 的作者與發布者名稱
+author:
+  name: "華山"
+
+# 非文章頁面（首頁、分類、標籤）的預設分享圖；文章用各自的 image。
+# 只套用到 pages，否則沒有設 image 的文章會蓋掉 theme「取內文第一張圖」的 fallback。
+defaults:
+  - scope:
+      path: ""
+      type: "pages"
+    values:
+      image: "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi48qABWAuZfM18TO5O6mYZheuXbroDrqTI-z6ancAjLGyZYbiIg4_sO_LfJ8F65uDvMQT1hUL3Qxs9mPhlZmjGsBR2V84lsRQOR8qSQVxCsCIlpk2TXBCeabigXgVt2lIZghWBN8pC2jdocJRNP14lBI9IaDGy_VsbWFJoTQx2H5KgnKPMWxl0-ZvSP7c/s1600/20231007_121525.jpg"
+
 # Plugins
 plugins:
   - jekyll-paginate
