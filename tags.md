@@ -1,6 +1,6 @@
 ---
 layout: tags
-title: Tags
+title: 標籤
 permalink: /tags
 comments: false
 sitemap: false
