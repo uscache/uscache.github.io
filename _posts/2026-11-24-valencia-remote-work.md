@@ -10,8 +10,8 @@ description: "為什麼瓦倫西亞是西班牙的數位遊牧勝地？從地中
 
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
-    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20260921_palau_de_las_arts.jpg' style='margin-left: auto; margin-right: auto;'>
-      <img alt="瓦倫西亞的藝術歌劇院" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20260921_palau_de_las_arts.jpg' border='0' style="width: 100%; height: auto;" />
+    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20260921_palau_de_las_arts.webp' style='margin-left: auto; margin-right: auto;'>
+      <img alt="瓦倫西亞的藝術歌劇院" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20260921_palau_de_las_arts.webp' border='0' style="width: 100%; height: auto;" />
     </a>
       <figcaption>
         瓦倫西亞的藝術歌劇院
@@ -32,8 +32,8 @@ description: "為什麼瓦倫西亞是西班牙的數位遊牧勝地？從地中
 
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
-    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20260915_beach.jpg' style='margin-left: auto; margin-right: auto;'>
-      <img alt="夏天的海灘濕度居然很低。當然一樣炎熱。" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20260915_beach.jpg' border='0' style="width: 100%; height: auto;" />
+    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20260915_beach.webp' style='margin-left: auto; margin-right: auto;'>
+      <img alt="夏天的海灘濕度居然很低。當然一樣炎熱。" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20260915_beach.webp' border='0' style="width: 100%; height: auto;" />
     </a>
       <figcaption>
         夏天的海灘濕度居然很低。當然一樣炎熱。
@@ -48,8 +48,8 @@ description: "為什麼瓦倫西亞是西班牙的數位遊牧勝地？從地中
 
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
-    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20260912_162634.webp' style='margin-left: auto; margin-right: auto;'>
-      <img alt="9月底正是西班牙瓜類盛產的季節。西瓜、西班牙西瓜一公斤1歐元(一台斤台幣25元)" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20260912_162634.webp' border='0' style="width: 100%; height: auto;" />
+    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20260912_melon.webp' style='margin-left: auto; margin-right: auto;'>
+      <img alt="9月底正是西班牙瓜類盛產的季節。西瓜、西班牙香瓜1公斤1歐元(1台斤台幣25元)" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20260912_melon.webp' border='0' style="width: 100%; height: auto;" />
     </a>
       <figcaption>
         9月底正是西班牙瓜類盛產的季節。西瓜、西班牙西瓜一公斤1歐元(一台斤台幣25元)。
@@ -67,8 +67,8 @@ description: "為什麼瓦倫西亞是西班牙的數位遊牧勝地？從地中
 
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
-    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20261021_fountain.jpg' style='margin-left: auto; margin-right: auto;'>
-      <img alt="路邊的一處噴泉ˇ及四周的民宅。完全不是觀光景點，就能這麼漂亮。" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/20261021_fountain.jpg' border='0' style="width: 100%; height: auto;" />
+    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261021_fountain.webp' style='margin-left: auto; margin-right: auto;'>
+      <img alt="路邊的一處噴泉ˇ及四周的民宅。完全不是觀光景點，就能這麼漂亮。" src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261021_fountain.webp' border='0' style="width: 100%; height: auto;" />
     </a>
       <figcaption>
         路邊的一處噴泉ˇ及四周的民宅。完全不是觀光景點，就能這麼漂亮。
@@ -88,8 +88,8 @@ Coliving相當類似分租套房：一群人住在同一層或同一棟建築物
 
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
-    <a href='placeholder' style='margin-left: auto; margin-right: auto;'>
-      <img alt="2樓的共享辦公室一隅。有兩間會議室、一間focus room。另備有咖啡機與小冰箱。" src='placeholder' border='0' style="width: 100%; height: auto;" />
+    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261013__shared_office.webp' style='margin-left: auto; margin-right: auto;'>
+      <img src='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261013__shared_office.webp' border='0' style="width: 100%; height: auto;" alt="2樓的共享辦公室一隅。有兩間會議室、一間focus room。另備有咖啡機與小冰箱。" />
     </a>
       <figcaption>
         2樓的共享辦公室一隅。有兩間會議室、一間focus room。另備有咖啡機與小冰箱。
@@ -103,14 +103,13 @@ Coliving相當類似分租套房：一群人住在同一層或同一棟建築物
 我們在規劃旅程之前並不知曉這個住宿模式，只是為了找一個能負擔得起、又有共享辦公室的地方，誤打誤撞來到了瓦倫西亞的這間coliving，才意外發現是個寶藏。
 
 
-
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
-    <a href='placeholder' style='margin-left: auto; margin-right: auto;'>
-      <img alt="我們那層樓的客廳和餐廳" src='placeholder' border='0' style="width: 100%; height: auto;" />
+    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261014_living_room.webp' style='margin-left: auto; margin-right: auto;'>
+      <img loading="lazy" width="320" height="auto" src="https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261014_living_room.webp" alt="我住的那層樓的客廳和餐廳。空間很開闊。">
     </a>
       <figcaption>
-        我們那層樓的客廳和餐廳
+        我住的那層樓的客廳和餐廳。空間很開闊。
       </figcaption>
   </figure>
 </div>
@@ -118,8 +117,8 @@ Coliving相當類似分租套房：一群人住在同一層或同一棟建築物
 
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
-    <a href='placeholder' style='margin-left: auto; margin-right: auto;'>
-      <img alt="廚房" src='placeholder' border='0' style="width: 100%; height: auto;" />
+    <a href='https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261014_kitchen.webp' style='margin-left: auto; margin-right: auto;'>
+      <img loading="lazy" width="320" height="auto" src="https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261014_kitchen.webp" alt="廚房" >
     </a>
       <figcaption>
         廚房
@@ -137,10 +136,10 @@ Coliving相當類似分租套房：一群人住在同一層或同一棟建築物
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
     <a href='placeholder' style='margin-left: auto; margin-right: auto;'>
-      <img alt="「紅通通」的料理大集合。想偷懶就帶紅酒、火腿、番茄。" src='placeholder' border='0' style="width: 100%; height: auto;" />
+      <img loading="lazy" alt="" width="320" height="auto" src="https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261105_family-dinner.webp" alt="「紅通通」的料理大集合。想偷懶就帶紅酒、火腿、番茄。">
     </a>
       <figcaption>
-        「紅通通」的料理大集合。想偷懶就帶紅酒、火腿、番茄。
+        「紅通通」料理大集合。想偷懶就帶紅酒、火腿、番茄。
       </figcaption>
   </figure>
 </div>
@@ -175,10 +174,10 @@ Coliving相當類似分租套房：一群人住在同一層或同一棟建築物
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
     <a href='placeholder' style='margin-left: auto; margin-right: auto;'>
-      <img alt="caption_holder" src='placeholder' border='0' style="width: 100%; height: auto;" />
+        <img loading="lazy" alt="" width="320" height="auto" src="https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20260913_dawn.webp" alt="工作4小時候，終於天亮了。簡直輪班星人。">
     </a>
       <figcaption>
-        caption_holder
+        工作4小時候，終於天亮了。簡直輪班星人。
       </figcaption>
   </figure>
 </div>
@@ -192,7 +191,7 @@ Coliving相當類似分租套房：一群人住在同一層或同一棟建築物
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
     <a href='placeholder' style='margin-left: auto; margin-right: auto;'>
-      <img alt="陽台看出去的風景" src='placeholder' border='0' style="width: 100%; height: auto;" />
+      <img loading="lazy" alt="" width="320" height="auto" src="https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261013_view_from_balcony.webp" alt="陽台看出去的風景">
     </a>
       <figcaption>
         陽台看出去的風景
