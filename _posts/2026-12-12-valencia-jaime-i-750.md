@@ -124,7 +124,7 @@ image: "https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-jaime-
   </figure>
 </div>
 
-我這個外國人看這一切中世紀遊行活動看得津津有味。不曉得他們本地人怎麼想？會不會就是類似我們看八家將那些傳統節慶活動的感受？但無論如何，一路上都還是有蠻多民眾來湊熱鬧。
+我這外國人看中世紀遊行看得津津有味。不曉得他們本地人怎麼想？會不會就是類似我們看八家將那些傳統節慶活動的感受？或許一路上這些來湊熱鬧的民眾就是最好的答案。
 
 <div>
   <figure align="center" cellpadding="0" cellspacing="0" style="margin-left: auto; margin-right: auto;">
