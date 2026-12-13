@@ -195,7 +195,9 @@ Coliving相當類似分租套房：一群人住在同一層或同一棟建築物
       <img loading="lazy" width="320" height="auto" src="https://pub-6024b8af27cd4a6c989e7d3e56d93d66.r2.dev/2026/valencia-remote-work/20261013_view_from_balcony.webp" alt="陽台看出去的風景">
     </a>
       <figcaption>
-        陽台看出去的風景
+        從寢室陽台看出去的風景
       </figcaption>
   </figure>
 </div>
+
+<span style="font-size: xx-small;">(造訪日期: 2026年9至11月)</span>
